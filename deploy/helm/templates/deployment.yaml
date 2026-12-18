@@ -46,6 +46,7 @@ spec:
             {{- toYaml . | nindent 12 }}
           {{- end }}
           args:
+            - "-html-static-dir=/usr/share/headlamp/frontend"
             {{- if .Values.config.inCluster }}
             - "-in-cluster"
             {{- end }}
