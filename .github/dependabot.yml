@@ -1,7 +1,7 @@
 version: 2
 updates:
   - package-ecosystem: "helm"
-    directory: "/chart"
+    directory: "/deploy/helm"
     schedule:
       interval: "weekly"
     cooldown:

@@ -1,8 +1,11 @@
+# Required when pulling from dhi.io or a private registry
+imagePullSecrets: []
+
 app:
   name: headlamp
   image:
-    repository: ghcr.io/headlamp-k8s/headlamp
-    tag: v0.46.0
+    repository: dhi.io/headlamp
+    tag: "0.46.0-debian13"
     pullPolicy: IfNotPresent
   replicaCount: 1
   port: 4466
@@ -22,9 +25,9 @@ app:
         - ALL
   podSecurityContext:
     runAsNonRoot: true
-    runAsUser: 100
-    runAsGroup: 101
-    fsGroup: 101
+    runAsUser: 65532
+    runAsGroup: 65532
+    fsGroup: 65532
     fsGroupChangePolicy: OnRootMismatch
     seccompProfile:
       type: RuntimeDefault
