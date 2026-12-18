@@ -1,3 +1,6 @@
+# Required when pulling from dhi.io or a private registry
+imagePullSecrets: []
+
 app:
   name: headlamp
   image:
