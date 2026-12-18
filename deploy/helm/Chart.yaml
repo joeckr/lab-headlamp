@@ -1,5 +1,5 @@
 apiVersion: v2
-name: lab-headlamp
+name: headlamp
 description: Helm chart for deploying Headlamp Kubernetes Web UI with Restricted PSS, Traefik Gateway API, Longhorn PVC, and Zitadel OIDC
 type: application
 version: 0.3.0
