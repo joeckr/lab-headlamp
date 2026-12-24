@@ -46,7 +46,6 @@ Extended guides live under [`docs/`](docs/README.md):
 ```text
 .
 ├── .github/
-│   ├── dependabot.yml
 │   └── workflows/
 │       ├── lint.yml                 # Lints workflows, commits, and shell scripts
 │       ├── security.yml             # Secret scanning, Trivy config scan, and workflow audits
